@@ -41,7 +41,8 @@ Each kit comes with all of the materials needed to get started. Provided are
 * Motor Driver Data: Using the plug to socket jumper wires, connect the holes on the breadboard to the pins on the motor driver
 
 | Hole on breadboard  | h8 | h7 | h6 | h5 | h4 | h3 |
-| Pin on motor driver  | ENA | IN1 | IN2 | IN3 | IN4 | ENB |
+| ------------------  | -- | -- | -- | -- | -- | -- |
+| Pin on motor driver | ENA | IN1 | IN2 | IN3 | IN4 | ENB |
 
 ### Step 6 Materials: Battery holder, 5X AA battery holders
 **When batteries are inside the battery holder, DO NOT let the red and the black wires touch contacts, this will short circuit and melt the wires**
