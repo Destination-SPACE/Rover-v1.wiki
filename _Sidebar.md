@@ -3,4 +3,4 @@
 
 * ### [Installing IDE](https://github.com/Destination-SPACE/Rover-v1/wiki/Installing-IDE)
 
-* ### [Coding](https://github.com/Destination-SPACE/Weather-Station/wiki/Coding)
+* ### [Programming the Rover](https://github.com/Destination-SPACE/Rover-v1/wiki/Programming-the-Rover)
