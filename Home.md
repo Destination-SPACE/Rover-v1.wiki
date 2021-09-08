@@ -41,7 +41,7 @@ Each kit comes with all of the materials needed to get started. Provided are
 * Motor Driver Data: Using the plug to socket jumper wires, connect the holes on the breadboard to the pins on the motor driver
 
 | Hole on breadboard  | Pin on motor driver |
-| ------------------  | ------------------- |
+| :---:  | :---: |
 | h8 | ENA |
 | h7 | IN1 |
 | h6 | IN2 |
