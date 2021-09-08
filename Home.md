@@ -15,4 +15,4 @@ Each kit comes with all of the materials needed to get started. Provided are
 * Screw driver
 * Rubber bands
 * AA batteries
-![](https://github.com/Destination-SPACE/Rover-v1/tree/main/assets/parts.jpg)
+![](https://github.com/Destination-SPACE/Weather-Station/blob/main/assets/parts.jpg)
